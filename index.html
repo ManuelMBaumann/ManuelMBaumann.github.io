@@ -17,6 +17,8 @@
 			--text: #777777;
 			--heading: #222222;
 			--soft: #f9f9ff;
+			--icon: #1a3a6b;
+			--icon-hover: #3b6cc4;
 		}
 		* { box-sizing: border-box; }
 		html { scroll-behavior: smooth; }
@@ -36,10 +38,10 @@
 
 		/* Banner */
 		.banner {
-			min-height: 90vh;
+			min-height: 75vh;
 			display: flex;
 			align-items: center;
-			padding: 60px 0;
+			padding: 50px 0;
 		}
 		.banner .container {
 			display: flex;
@@ -48,7 +50,7 @@
 			gap: 60px;
 			width: 100%;
 		}
-		.banner .portrait { flex: 0 0 40%; max-width: 420px; }
+		.banner .portrait { flex: 0 0 38%; max-width: 380px; }
 		.banner .portrait img {
 			display: block;
 			width: 100%;
@@ -65,8 +67,10 @@
 		.banner h1 .name { font-weight: 600; font-size: 40px; white-space: nowrap; }
 		.banner h1 .title { font-size: 30px; white-space: nowrap; }
 		.banner .icons { font-size: 32px; font-weight: 400; line-height: 1.4em; }
-		.banner .icons a { margin-right: 14px; display: inline-block; }
+		.banner .icons a { margin-right: 14px; display: inline-block; color: var(--icon); }
+		.banner .icons a:hover, footer .social a:hover { color: var(--icon-hover); }
 		.banner .icons a i { vertical-align: middle; }
+		.banner .icons .cv-icon { vertical-align: middle; }
 
 		/* Sections */
 		section.content { padding: 70px 0; border-top: 1px solid #f1f1f6; }
@@ -87,7 +91,7 @@
 		.bio li:last-child { border-bottom: 0; }
 		.bio .years {
 			flex: 0 0 170px;
-			color: var(--accent);
+			color: var(--icon);
 			font-weight: 600;
 		}
 		.bio .org { color: var(--heading); font-weight: 600; }
@@ -95,6 +99,7 @@
 
 		/* Publications */
 		.pub { display: flex; gap: 30px; align-items: flex-start; }
+		.pub + .pub { margin-top: 50px; }
 		.pub .thumb { flex: 0 0 25%; max-width: 220px; }
 		.pub .thumb img {
 			width: 100%;
@@ -131,7 +136,7 @@
 			color: var(--heading);
 		}
 		footer .social { font-size: 24px; margin-top: 14px; }
-		footer .social a { margin-right: 12px; }
+		footer .social a { margin-right: 12px; color: var(--icon); }
 		footer .bottom { margin-top: 40px; font-size: 12px; }
 
 		@media (max-width: 991px) {
@@ -169,7 +174,7 @@
 					<a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Manuel+Baumann" title="Google Scholar" aria-label="Google Scholar"><i class="fab fa-google-scholar"></i></a>
 					<a href="https://x.com/ManuelMBaumann" title="X" aria-label="X"><i class="fab fa-square-x-twitter"></i></a>
 					<a href="mailto:manuelmbaumann@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
-					<a href="Resume-Manuel-Baumann.pdf" title="CV (PDF)" aria-label="CV (PDF)"><i class="fas fa-file-pdf"></i></a>
+					<a href="Resume-Manuel-Baumann.pdf" title="CV" aria-label="CV"><svg class="cv-icon" viewBox="0 0 384 512" width="1em" height="1em" aria-hidden="true"><path fill="currentColor" d="M0 64C0 28.7 28.7 0 64 0H224V128c0 17.7 14.3 32 32 32H384V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V64zm384 64H256V0L384 128z"/><text x="192" y="400" text-anchor="middle" fill="#fff" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="150">CV</text></svg></a>
 				</div>
 			</div>
 		</div>
@@ -234,6 +239,72 @@
 					PhD Thesis, 2018, Delft University of Technology</p>
 					<a href="https://repository.tudelft.nl/islandora/object/uuid:b1024bc5-46ad-450e-a3d3-090a166a67a7?collection=research" class="btn">TU Delft Repository</a>
 					<a href="http://www.digitaalproefschrift.nl/ebooks/manuel_baumann/mobile/index.html#p=1" class="btn">eBook</a>
+				</div>
+			</div>
+
+			<div class="pub">
+				<div class="thumb">
+					<a href="https://www.degruyter.com/view/j/auto.2019.67.issue-12/auto-2019-0075/auto-2019-0075.xml" title="Open publisher page"><img src="img/pub-surrogate-microgrids.png" alt="First page of the paper"></a>
+				</div>
+				<div>
+					<h3>Surrogate models in bidirectional optimization of coupled microgrids</h3>
+					<p>M. Baumann, S. Grundel, P. Sauerteig, and K. Worthmann<br>
+					at &ndash; Automatisierungstechnik, 2019, 67(12), 1035&ndash;1046</p>
+					<a href="https://www.degruyter.com/view/j/auto.2019.67.issue-12/auto-2019-0075/auto-2019-0075.xml" class="btn">Publisher</a>
+					<a href="https://arxiv.org/abs/1911.04547" class="btn">arXiv</a>
+				</div>
+			</div>
+
+			<div class="pub">
+				<div class="thumb">
+					<a href="https://epubs.siam.org/doi/abs/10.1137/17M1135281" title="Open publisher page"><img src="img/pub-spacetime-pod.png" alt="First page of the paper"></a>
+				</div>
+				<div>
+					<h3>Space-Time Galerkin POD with Application in Optimal Control of Semilinear Partial Differential Equations</h3>
+					<p>M. Baumann, P. Benner, and J. Heiland<br>
+					SIAM Journal on Scientific Computing, 2018, 40(3), A1611&ndash;A1641</p>
+					<a href="https://epubs.siam.org/doi/abs/10.1137/17M1135281" class="btn">Journal</a>
+					<a href="https://arxiv.org/abs/1611.04050" class="btn">arXiv</a>
+					<a href="https://zenodo.org/record/166339" class="btn">Source Code</a>
+				</div>
+			</div>
+
+			<div class="pub">
+				<div class="thumb">
+					<a href="https://doi.org/10.1016/j.apnum.2018.08.020" title="Open publisher page"><img src="img/pub-two-level-precond.png" alt="First page of the paper"></a>
+				</div>
+				<div>
+					<h3>An efficient two-level preconditioner for multi-frequency wave propagation problems</h3>
+					<p>M. Baumann and M. B. van Gijzen<br>
+					Applied Numerical Mathematics, 2018, 135, 316&ndash;332</p>
+					<a href="https://doi.org/10.1016/j.apnum.2018.08.020" class="btn">Publisher</a>
+					<a href="https://github.com/ManuelMBaumann/opt_tau" class="btn">Source Code</a>
+					<a href="https://manuelmbaumann.github.io/optimal-tau/" class="btn">Applet</a>
+				</div>
+			</div>
+
+			<div class="pub">
+				<div class="thumb">
+					<a href="https://link.springer.com/article/10.1007/s10596-017-9667-7" title="Open publisher page"><img src="img/pub-msss-elastic.png" alt="First page of the paper"></a>
+				</div>
+				<div>
+					<h3>An MSSS-Preconditioned Matrix Equation Approach for the Time-Harmonic Elastic Wave Equation at Multiple Frequencies</h3>
+					<p>M. Baumann, R. Astudillo, Y. Qiu, E. Ang, M. B. van Gijzen, and R.-E. Plessix<br>
+					Computational Geosciences, 2017, 22(1), 43&ndash;61</p>
+					<a href="https://link.springer.com/article/10.1007/s10596-017-9667-7" class="btn">Publisher</a>
+					<a href="https://github.com/ManuelMBaumann/elastic_benchmarks" class="btn">Source Code</a>
+				</div>
+			</div>
+
+			<div class="pub">
+				<div class="thumb">
+					<a href="https://epubs.siam.org/doi/abs/10.1137/140979927" title="Open publisher page"><img src="img/pub-nested-krylov.png" alt="First page of the report"></a>
+				</div>
+				<div>
+					<h3>Nested Krylov methods for shifted linear systems</h3>
+					<p>M. Baumann and M. B. van Gijzen<br>
+					SIAM Journal on Scientific Computing, 2015, 37(5), S90&ndash;S112</p>
+					<a href="https://epubs.siam.org/doi/abs/10.1137/140979927" class="btn">Journal</a>
 				</div>
 			</div>
 		</div>
