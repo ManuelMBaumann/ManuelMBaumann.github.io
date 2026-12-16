@@ -11,8 +11,6 @@
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;600&display=swap">
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
-
 	<style>
 		:root {
 			--accent: #16594c;
@@ -64,7 +62,8 @@
 			line-height: 1.2em;
 			margin: 20px 0;
 		}
-		.banner h1 .name { font-weight: 600; }
+		.banner h1 .name { font-weight: 600; font-size: 40px; white-space: nowrap; }
+		.banner h1 .title { font-size: 30px; white-space: nowrap; }
 		.banner .icons { font-size: 32px; font-weight: 400; line-height: 1.4em; }
 		.banner .icons a { margin-right: 14px; display: inline-block; }
 		.banner .icons a i { vertical-align: middle; }
@@ -142,7 +141,8 @@
 			.banner h1 br { display: none; }
 		}
 		@media (max-width: 767px) {
-			.banner h1 { font-size: 36px; }
+			.banner h1 .name { font-size: 32px; }
+			.banner h1 .title { font-size: 22px; }
 			.banner .icons { font-size: 28px; }
 			.bio li { flex-direction: column; gap: 0; }
 			.bio .years { flex: none; }
@@ -160,13 +160,14 @@
 				<img src="img/portrait.jpg" alt="Portrait of Manuel Baumann">
 			</div>
 			<div class="intro">
-				<h1><span class="name">Manuel Baumann</span><br>
-				Senior Software Developer</h1>
+				<h1><span class="name">Manuel Baumann, PhD</span><br>
+				<span class="title">Senior Software Developer</span></h1>
 				<div class="icons">
 					<a href="https://www.linkedin.com/in/manuelmbaumann" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
 					<a href="https://www.xing.com/profile/Manuel_Baumann" title="Xing" aria-label="Xing"><i class="fab fa-xing-square"></i></a>
 					<a href="https://github.com/ManuelMBaumann" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-					<a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Manuel+Baumann" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar-square"></i></a>
+					<a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Manuel+Baumann" title="Google Scholar" aria-label="Google Scholar"><i class="fab fa-google-scholar"></i></a>
+					<a href="https://x.com/ManuelMBaumann" title="X" aria-label="X"><i class="fab fa-square-x-twitter"></i></a>
 					<a href="mailto:manuelmbaumann@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
 					<a href="Resume-Manuel-Baumann.pdf" title="CV (PDF)" aria-label="CV (PDF)"><i class="fas fa-file-pdf"></i></a>
 				</div>
@@ -225,7 +226,7 @@
 
 			<div class="pub">
 				<div class="thumb">
-					<img src="img/phd-thesis-cover.png" alt="PhD thesis cover">
+					<a href="http://www.digitaalproefschrift.nl/ebooks/manuel_baumann/mobile/index.html#p=1" title="Open eBook"><img src="img/phd-thesis-cover.png" alt="PhD thesis cover"></a>
 				</div>
 				<div>
 					<h3>Fast Iterative Solution of the Time-Harmonic Elastic Wave Equation at Multiple Frequencies</h3>
@@ -250,7 +251,8 @@
 				<a href="https://www.linkedin.com/in/manuelmbaumann" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
 				<a href="https://www.xing.com/profile/Manuel_Baumann" aria-label="Xing"><i class="fab fa-xing-square"></i></a>
 				<a href="https://github.com/ManuelMBaumann" aria-label="GitHub"><i class="fab fa-github"></i></a>
-				<a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Manuel+Baumann" aria-label="Google Scholar"><i class="ai ai-google-scholar-square"></i></a>
+				<a href="https://scholar.google.com/citations?view_op=search_authors&amp;mauthors=Manuel+Baumann" aria-label="Google Scholar"><i class="fab fa-google-scholar"></i></a>
+			<a href="https://x.com/ManuelMBaumann" title="X" aria-label="X"><i class="fab fa-square-x-twitter"></i></a>
 			</div>
 			<div class="bottom">Copyright &copy; <script>document.write(new Date().getFullYear());</script> Manuel Baumann</div>
 		</div>
