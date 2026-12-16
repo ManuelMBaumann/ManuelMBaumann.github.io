@@ -65,14 +65,14 @@
 			height: auto;
 			border-radius: 4px;
 		}
-		.banner .intro { flex: 1 1 50%; }
+		.banner .intro { flex: 1 1 50%; min-width: 0; max-width: 100%; }
 		.banner h1 {
 			font-size: 48px;
 			font-weight: 100;
 			line-height: 1.2em;
 			margin: 20px 0;
 		}
-		.banner h1 .name { font-weight: 600; font-size: 40px; white-space: nowrap; }
+		.banner h1 .name { font-weight: 600; font-size: 40px; overflow-wrap: break-word; }
 		.banner h1 .title { font-size: 30px; white-space: nowrap; }
 		.banner .icons { font-size: 32px; font-weight: 400; line-height: 1.4em; }
 		.banner .icons a { margin-right: 14px; display: inline-block; color: var(--icon); }
@@ -178,7 +178,7 @@
 				<img src="img/portrait.jpg" alt="Portrait of Manuel Baumann">
 			</div>
 			<div class="intro">
-				<h1><span class="name">Manuel Baumann, PhD</span><br>
+				<h1><span class="name">Manuel Baumann,&nbsp;PhD</span><br>
 				<span class="title">Senior Software Developer</span></h1>
 				<div class="icons">
 					<a href="https://www.linkedin.com/in/manuelmbaumann" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
